@@ -1,0 +1,74 @@
+{
+  "seo": {
+    "title": "Yeonha | Korean Cosplay Creator",
+    "description": "Korean anime cosplay creator. Discover Yeonha's private updates, exclusive cosplay drops, photos and short clips.",
+    "faviconUrl": "favicon.ico"
+  },
+  "theme": {
+    "accent": "#FF6FAE",
+    "pageColor": "#FFF7FA",
+    "pageColorDeep": "#F8F1FF",
+    "lavenderGlow": "#F2E9FF",
+    "peachGlow": "#FFE8D6"
+  },
+  "profile": {
+    "name": "Yeonha",
+    "handle": "Seo Yeon-ha",
+    "bio": "Korean anime cosplay creator • soft room, cute outfits & private drops below ♡",
+    "note": "new character drops soon ♡",
+    "avatarUrl": "uploads/avatar-yeonha.jpg",
+    "coverUrl": "uploads/cover-yeonha.jpg"
+  },
+  "links": [
+    {
+      "id": "telegram-link",
+      "title": "Private Telegram",
+      "subtitle": "closer updates, previews & private notes ♡",
+      "url": "https://t.me/+EMNC_kEB32o5NTQy",
+      "badge": "♡",
+      "emoji": "TG",
+      "iconImage": "assets/icons/icon-telegram.png",
+      "locked": false
+    },
+    {
+      "id": "content-link",
+      "title": "Fanvue VIP",
+      "subtitle": "exclusive cosplay drops are waiting here",
+      "url": "https://www.fanvue.com/seo_yeonha",
+      "badge": "VIP",
+      "emoji": "+",
+      "iconImage": "assets/icons/icon-fanvue.svg",
+      "locked": false
+    },
+    {
+      "id": "instagram-link",
+      "title": "Instagram",
+      "subtitle": "photos, stories & daily cosplay moments",
+      "url": "https://www.instagram.com/seo_yeonha_?igsh=MXAwY3Q4Z2ttbDM0NA%3D%3D&utm_source=qr",
+      "badge": "",
+      "emoji": "IG",
+      "iconImage": "assets/icons/icon-instagram.webp",
+      "locked": false
+    },
+    {
+      "id": "tiktok-link",
+      "title": "TikTok",
+      "subtitle": "short clips, dances & character reveals",
+      "url": "https://www.tiktok.com/@seo_yeonha_?_r=1&_t=ZT-972Gx97kFoM",
+      "badge": "",
+      "emoji": "TT",
+      "iconImage": "assets/icons/icon-tiktok.png",
+      "locked": false
+    },
+    {
+      "id": "threads-link",
+      "title": "Threads",
+      "subtitle": "thoughts, updates & little moments",
+      "url": "https://www.threads.com/@seo_yeonha_?igshid=NTc4MTIwNjQ2YQ==",
+      "badge": "",
+      "emoji": "@",
+      "iconImage": "assets/icons/icon-threads.png",
+      "locked": false
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Korean anime cosplay creator. Discover Yeonha's private updates, exclusive cosplay drops, photos and short clips." />
+    <meta name="theme-color" content="#FFF7FA" />
+    <meta property="og:title" content="Yeonha | Korean Cosplay Creator" />
+    <meta property="og:description" content="Soft room, cute outfits and private cosplay drops below." />
+    <meta property="og:image" content="uploads/cover-yeonha.jpg" />
+    <meta property="og:type" content="profile" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>Yeonha | Korean Cosplay Creator</title>
+    <link rel="icon" href="favicon.ico" />
+    <link rel="icon" type="image/png" sizes="512x512" href="favicon-512.png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="page-public" data-page="public" data-root=".">
+    <div class="page-glow page-glow-left" aria-hidden="true"></div>
+    <div class="page-glow page-glow-right" aria-hidden="true"></div>
+
+    <main class="app-shell">
+      <section class="profile-card">
+        <div class="cover-frame">
+          <div class="cover-image" id="coverImage"></div>
+
+          <div class="avatar-holder">
+            <div class="avatar-ring">
+              <img class="avatar-image" id="avatarImage" alt="Yeonha" />
+              <span class="avatar-fallback" id="avatarFallback">Y</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="profile-copy">
+          <div class="profile-copy__row">
+            <div>
+              <h1 class="editable editable-title" data-bind="profile.name" id="profileName"></h1>
+              <p class="profile-handle" id="profileHandle"></p>
+            </div>
+          </div>
+
+          <p class="editable editable-bio" data-bind="profile.bio" id="profileBio"></p>
+        </div>
+
+        <div class="links-stack" id="linksList"></div>
+        <p class="profile-note" id="profileNote"></p>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

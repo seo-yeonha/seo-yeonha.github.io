@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Yeonha catgirl monogram</title>
+  <circle cx="256" cy="256" r="248" fill="#FFF1F7"/>
+  <path d="M166 155 202 78l54 70M346 155 310 78l-54 70" fill="#241B2F" stroke="#241B2F" stroke-linejoin="round" stroke-width="18"/>
+  <path d="m192 116 14-30 23 31M320 117l23-31 14 30" fill="#FFB8D6"/>
+  <path d="m166 166 89 142v104M346 166 257 308" fill="none" stroke="#241B2F" stroke-linecap="round" stroke-linejoin="round" stroke-width="54"/>
+  <path d="M370 330c-23-29-76 5-36 43l36 33 36-33c40-38-13-72-36-43Z" fill="#FF6FAE"/>
+</svg>

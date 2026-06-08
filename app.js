@@ -132,13 +132,16 @@ function renderLinks(links = []) {
   refs.linksList.innerHTML = links.map((link) => {
     const url = String(link.url || "").trim();
     const disabledClass = url ? "" : " link-card--disabled";
+    const featuredClass = ["telegram-link", "content-link"].includes(link.id)
+      ? " link-card--featured"
+      : "";
     const tag = url ? "a" : "div";
     const attributes = url
       ? ` href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer"`
       : ' aria-disabled="true"';
 
     return `
-    <${tag} class="link-card${disabledClass}"${attributes}>
+    <${tag} class="link-card${featuredClass}${disabledClass}"${attributes}>
       <div class="link-icon">${renderLinkIconMarkup(link)}</div>
       <div class="link-copy">
         <h2 class="editable link-title">${escapeHtml(link.title)}</h2>

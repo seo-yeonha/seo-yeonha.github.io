@@ -16,14 +16,14 @@
     "handle": "Seo Yeon-ha",
     "bio": "Korean anime cosplay creator • soft room, cute outfits & private drops below ♡",
     "note": "new character drops soon ♡",
-    "avatarUrl": "uploads/avatar-yeonha.jpg",
-    "coverUrl": "uploads/cover-yeonha.jpg"
+    "avatarUrl": "uploads/avatar-yeonha-2026.png",
+    "coverUrl": "uploads/cover-yeonha-2026.png"
   },
   "links": [
     {
       "id": "telegram-link",
       "title": "Private Telegram",
-      "subtitle": "closer updates, previews & private notes ♡",
+      "subtitle": "closer updates, previews & next cosplay polls ♡",
       "url": "https://t.me/+EMNC_kEB32o5NTQy",
       "badge": "♡",
       "emoji": "TG",
@@ -33,7 +33,7 @@
     {
       "id": "content-link",
       "title": "Fanvue VIP",
-      "subtitle": "exclusive cosplay drops are waiting here",
+      "subtitle": "exclusive cosplay drops & private sets",
       "url": "https://www.fanvue.com/seo_yeonha",
       "badge": "VIP",
       "emoji": "+",
